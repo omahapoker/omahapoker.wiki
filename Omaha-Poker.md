@@ -8,7 +8,7 @@ Der zweite bemerkenswerte Unterschied zu Texas Hold'em ist die Tatsache, dass di
 
 In Texas Hold'em können Sie eine beliebige Kombination Ihrer beiden Hole Cards verwenden oder eine davon ganz auslassen. Du kannst vier Karten aus den Gemeinschaftskarten und eine aus deiner Hand oder zwei aus deiner Hand, kombiniert mit drei aus der Gemeinschaftskarte, verwenden.
 
-![](https://images.covers.com/editorial/2012/383x165/omaha_pic030112.jpg)
+![](http://www.bestcasinopayouts.co.uk/wp-content/uploads/2014/02/Omaha-Hi-Lo-Poker.jpg)
 
 Omaha ist ein bisschen schwieriger. Du musst 2 deiner Hole Cards verwenden, um deine bestmögliche Hand zu bilden. Wenn alle Herzen auf dem Spielbrett stehen und Sie ein Ass mit Herz und einen König mit Diamanten haben, würden Sie in Texas Hold'em einen Flush haben. Wenn Sie Omaha spielen, halten Sie einfach ein Ass-High-Hand, da beide Karten verwendet werden müssen.
 
